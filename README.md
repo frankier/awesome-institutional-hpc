@@ -39,6 +39,9 @@ Every cluster is different. Always consult your own institutions. The most commo
   * SLURM support though [its built-in SLURM executor](https://www.nextflow.io/docs/latest/executor.html#slurm).
 * [bpipe](https://github.com/ssadedin/bpipe) Workflow manager with cluster support.
 * [toil](https://toil.readthedocs.io/en/releases-3.6.x/index.html) - Workflow manager with [batch system support](https://toil.readthedocs.io/en/releases-3.6.x/batchSystem.html).
+* [Horus Runtime](https://github.com/temple-compute/horus-runtime) - Workflow manager for pipelines written in YAML or Python; completed tasks are skipped on re-run.
+  * SLURM support through the [horus-slurm](https://github.com/temple-compute/horus-slurm) plugin, with jobs submitted from the login node.
+  * Apptainer containers through [horus-singularity](https://github.com/temple-compute/horus-singularity).
 
 ## SLURM wrappers and libraries
 
